@@ -7,6 +7,7 @@ services:
       - '1521:1521'
     environment:
       ORACLE_PASSWORD: Oracle123        # senha do SYS e SYSTEM
+      ORACLE_DATABASE: FREEPDB1         # PDB padrão para conexão
       APP_USER: estudo                  # usuario para praticar
       APP_USER_PASSWORD: Estudo123
     healthcheck:

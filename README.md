@@ -98,6 +98,12 @@ uvx ruff check . --fix && uvx ruff format .
 - [MySQL Connector](src/mysql/main.py).
 - [MySQL Connector + SQLAlchemy](src/mysql/main_sqlalchemy.py).
 
+### Oracle
+
+- [Docker-compose](src/oracle/docker-compose.yml).
+- [python-oracledb](src/oracle/main.py).
+- [python-oracledb + SQLAlchemy](src/oracle/main_sqlalchemy.py).
+
 ### PostgreSQL
 
 - [Docker-compose](src/postgresql/docker-compose.yml).
@@ -127,6 +133,7 @@ uvx ruff check . --fix && uvx ruff format .
 - [Microsoft Access](https://www.microsoft.com/pt-br/microsoft-365/access).
 - [Microsoft SQL Server](https://www.microsoft.com/pt-br/sql-server/sql-server-downloads).
 - [MySQL](https://www.mysql.com/).
+- [Oracle](https://www.oracle.com/database/).
 - [PostgreSQL](https://www.postgresql.org/).
 - [Redis](https://redis.io/).
 - [SQLite](https://www.sqlite.org/).
@@ -137,6 +144,7 @@ uvx ruff check . --fix && uvx ruff format .
 - [PyMongo](https://pypi.org/project/pymongo/).
 - [Pyodbc](https://pypi.org/project/pymongo/).
 - [MySQL Connector](https://pypi.org/project/mysql-connector-python/).
+- [python-oracledb](https://pypi.org/project/oracledb/).
 - [Redis Connector](https://pypi.org/project/redis/).
 
 ---
