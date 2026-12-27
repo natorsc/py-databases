@@ -1,10 +1,10 @@
 # Dominando bancos de dados com Python
 
-[![natorsc - databases-with-python](https://img.shields.io/static/v1?label=natorsc&message=databases-with-python&color=blue&logo=github)](https://github.com/natorsc/databases-with-python)
+[![natorsc - py-databases](https://img.shields.io/static/v1?label=natorsc&message=py-databases&color=blue&logo=github)](https://github.com/natorsc/py-databases)
 &emsp;
-[![stars - databases-with-python](https://img.shields.io/github/stars/natorsc/databases-with-python?style=social)](https://github.com/natorsc/databases-with-python)
+[![stars - py-databases](https://img.shields.io/github/stars/natorsc/py-databases?style=social)](https://github.com/natorsc/py-databases)
 &emsp;
-[![forks - databases-with-python](https://img.shields.io/github/forks/natorsc/databases-with-python?style=social)](https://github.com/natorsc/databases-with-python)
+[![forks - py-databases](https://img.shields.io/github/forks/natorsc/py-databases?style=social)](https://github.com/natorsc/py-databases)
 
 [![License MIT](https://img.shields.io/static/v1?label=License&message=MIT&color=blue)](./LICENSE)
 [![uv](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/uv/main/assets/badge/v0.json)](https://github.com/astral-sh/uv)
