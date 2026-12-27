@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """CRUD - SQLAlchemy - MySQL Connector - MySQL."""
 
 from sqlalchemy import (

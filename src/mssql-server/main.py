@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """CRUD - Python - PyODBC - SQL Server."""
 
 import pyodbc

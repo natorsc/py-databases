@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """CRUD - Python - MongoEngine - MongoDB."""
 
 from mongoengine import Document, IntField, StringField, connect, disconnect

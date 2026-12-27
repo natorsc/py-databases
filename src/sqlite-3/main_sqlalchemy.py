@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """CRUD - SQLAlchemy - SQLite3."""
 
 import pathlib

@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """CRUD - SQLAlchemy - Psycopg - PostgreSQL."""
 
 from sqlalchemy import (

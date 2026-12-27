@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """CRUD - pyodbc - Microsoft Access."""
 
 import pathlib
@@ -8,9 +7,7 @@ import pyodbc
 BASE_DIR = pathlib.Path(__file__).resolve().parent
 DB_FILE = BASE_DIR.joinpath('example.accdb')
 
-con = pyodbc.connect(
-    'DRIVER={Microsoft Access Driver (*.mdb, *.accdb)};' f'DBQ={DB_FILE};'
-)
+con = pyodbc.connect(f'DRIVER={{Microsoft Access Driver (*.mdb, *.accdb)}};DBQ={DB_FILE};')
 
 # Cursor (DML, DDL, etc).
 cur = con.cursor()

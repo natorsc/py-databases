@@ -1,7 +1,7 @@
 [project]
 name = "py-databases"
 version = "0.1.0"
-description = "Add your description here"
+description = "Learn how to work with various databases using Python."
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
@@ -16,21 +16,23 @@ dependencies = [
 ]
 
 [tool.ruff]
-extend-exclude = [
-    "migrations",
-    "manage.py",
-]
 line-length = 120
+target-version = "py314"
 
 [tool.ruff.lint]
 select = [
     "E",   # pycodestyle errors.
+    "W",   # pycodestyle warnings.
     "F",   # pyflakes.
-    "I",   # isort (organização de imports).
+    "I",   # isort (import sorting).
+    "UP",  # pyupgrade.
+    "B",   # flake8-bugbear.
 ]
 
 [tool.ruff.lint.isort]
 combine-as-imports = true
 
-[tool.ruff.lint.per-file-ignores]
-"**/settings*.py" = ["F401", "F403"]
+[tool.ruff.format]
+quote-style = "single"
+indent-style = "space"
+docstring-code-format = true

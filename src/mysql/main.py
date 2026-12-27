@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """CRUD - Python - MySQL Connector - MySQL."""
 
 from mysql.connector import connect

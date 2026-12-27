@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """CRUD - SQLAlchemy - python-oracledb - Oracle."""
 
 from sqlalchemy import (

@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """CRUD - Python - MariaDB Connector - MariaDB."""
 
 import mariadb

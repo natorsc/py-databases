@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """CRUD - SQLAlchemy - MySQL Connector - MariaDB."""
 
 from sqlalchemy import (

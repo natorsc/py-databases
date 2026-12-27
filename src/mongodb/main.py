@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """CRUD - Python - PyMongo - MongoDB."""
 
 from pymongo import MongoClient, ReturnDocument

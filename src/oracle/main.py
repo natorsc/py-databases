@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """CRUD - Python - python-oracledb - Oracle."""
 
 import oracledb

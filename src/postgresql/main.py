@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """CRUD - Python - Psycopg - PostgreSQL."""
 
 from psycopg import connect

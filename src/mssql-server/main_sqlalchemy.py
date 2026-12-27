@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """CRUD - SQLAlchemy - PyODBC - SQL Server (MSSQL)."""
 
 from sqlalchemy import (
