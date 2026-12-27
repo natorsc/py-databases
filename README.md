@@ -7,12 +7,13 @@
 [![forks - databases-with-python](https://img.shields.io/github/forks/natorsc/databases-with-python?style=social)](https://github.com/natorsc/databases-with-python)
 
 [![License MIT](https://img.shields.io/static/v1?label=License&message=MIT&color=blue)](./LICENSE)
-
 [![uv](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/uv/main/assets/badge/v0.json)](https://github.com/astral-sh/uv)
+
+> 🇧🇷 [Versão em Português (Brasil)](./README.pt-BR.md)
 
 ## ✨ About this project
 
-Learn how to work with various databases using the Python programming language through practical examples, tips, and best practices.
+Learn how to work with various databases using the Python programming language through practical CRUD examples, Docker Compose setups, and best practices.
 
 ---
 
@@ -40,111 +41,122 @@ Your donation keeps this project alive and helps me continue creating and sharin
 
 ---
 
-## Uv
+## 🚀 Getting started
 
-[Site oficial](https://github.com/astral-sh/uv).
+### Install dependencies with uv
 
-### Verificar atualizações:
+[Official website](https://github.com/astral-sh/uv).
 
 ```bash
-uv tree --outdated --depth=1
-uv lock --upgrade-package nome_do_pacote
 uv sync
 ```
 
----
+Check and upgrade dependencies:
 
-## Ruff
+```bash
+uv tree --outdated --depth=1
+uv lock --upgrade-package package_name
+uv sync
+```
 
-[Site oficial](https://github.com/astral-sh/ruff).
+### Lint and format with Ruff
 
-### Formatar código
+[Official website](https://github.com/astral-sh/ruff).
 
 ```bash
 uvx ruff check . --fix && uvx ruff format .
 ```
 
+### Run a database container with Docker Compose
+
+Each database folder includes a `docker-compose.yml` configured with healthchecks, log rotation, and no persistent volumes (ideal for quick study and connection testing):
+
+```bash
+docker compose -f src/postgresql/docker-compose.yml up -d --wait
+uv run python src/postgresql/main.py
+docker compose -f src/postgresql/docker-compose.yml down
+```
+
 ---
 
-## Databases
+## 🗄️ Databases
 
 ### MariaDB
 
-- [Docker-compose](src/mariadb/docker-compose.yml).
-- [MariaDB Connector](src/mariadb/main.py).
-- [MariaDB Connector + SQLAlchemy](src/mariadb/main_sqlalchemy.py).
-- [MySQL Connector](src/mariadb/mysql_connector.py).
-- [MySQL Connector + SQLAlchemy](src/mariadb/mysql_connector_sqlalchemy.py).
+- [Docker Compose](src/mariadb/docker-compose.yml)
+- [MariaDB Connector](src/mariadb/main.py)
+- [MariaDB Connector + SQLAlchemy](src/mariadb/main_sqlalchemy.py)
+- [MySQL Connector](src/mariadb/mysql_connector.py)
+- [MySQL Connector + SQLAlchemy](src/mariadb/mysql_connector_sqlalchemy.py)
 
 ### MongoDB
 
-- [Docker-compose](src/mongodb/docker-compose.yml).
-- [PyMongo](src/mongodb/main.py).
-- [MongoEngine](src/mongodb/main_mongoengine.py).
+- [Docker Compose](src/mongodb/docker-compose.yml)
+- [PyMongo](src/mongodb/main.py)
+- [MongoEngine](src/mongodb/main_mongoengine.py)
 
 ### Microsoft Access
 
-- [Pyodbc Connector](src/ms-access/main.py).
+- [Pyodbc Connector](src/ms-access/main.py)
 
 ### Microsoft SQL Server
 
-- [Docker-compose](src/mssql-server/docker-compose.yml).
-- [Pyodbc Connector](src/mssql-server/main.py).
-- [Pyodbc Connector + SQLAlchemy](src/mssql-server/main_sqlalchemy.py).
+- [Docker Compose](src/mssql-server/docker-compose.yml)
+- [Pyodbc Connector](src/mssql-server/main.py)
+- [Pyodbc Connector + SQLAlchemy](src/mssql-server/main_sqlalchemy.py)
 
 ### MySQL
 
-- [Docker-compose](src/mysql/docker-compose.yml).
-- [MySQL Connector](src/mysql/main.py).
-- [MySQL Connector + SQLAlchemy](src/mysql/main_sqlalchemy.py).
+- [Docker Compose](src/mysql/docker-compose.yml)
+- [MySQL Connector](src/mysql/main.py)
+- [MySQL Connector + SQLAlchemy](src/mysql/main_sqlalchemy.py)
 
 ### Oracle
 
-- [Docker-compose](src/oracle/docker-compose.yml).
-- [python-oracledb](src/oracle/main.py).
-- [python-oracledb + SQLAlchemy](src/oracle/main_sqlalchemy.py).
+- [Docker Compose](src/oracle/docker-compose.yml)
+- [python-oracledb](src/oracle/main.py)
+- [python-oracledb + SQLAlchemy](src/oracle/main_sqlalchemy.py)
 
 ### PostgreSQL
 
-- [Docker-compose](src/postgresql/docker-compose.yml).
-- [Psycopg](src/postgresql/main.py).
-- [Psycopg + SQLAlchemy](src/postgresql/main_sqlalchemy.py).
+- [Docker Compose](src/postgresql/docker-compose.yml)
+- [Psycopg](src/postgresql/main.py)
+- [Psycopg + SQLAlchemy](src/postgresql/main_sqlalchemy.py)
 
 ### Redis
 
-- [Docker-compose](src/redis/docker-compose.yml).
-- [Redis Connector](src/redis/main.py).
+- [Docker Compose](src/redis/docker-compose.yml)
+- [Redis Connector](src/redis/main.py)
 
 ### SQLite
 
-- [SQLite3](src/sqlite-3/main.py).
-- [SQLite3 + SQLAlchemy](src/sqlite-3/main_sqlalchemy.py).
+- [SQLite3](src/sqlite-3/main.py)
+- [SQLite3 + SQLAlchemy](src/sqlite-3/main_sqlalchemy.py)
 
 ---
 
-## Links
-
-- [SQLAlchemy](https://www.sqlalchemy.org/).
+## 🔗 Links
 
 ### Official websites
 
-- [MariaDB](https://mariadb.org/).
-- [MongoDB](https://www.mongodb.com/).
-- [Microsoft Access](https://www.microsoft.com/pt-br/microsoft-365/access).
-- [Microsoft SQL Server](https://www.microsoft.com/pt-br/sql-server/sql-server-downloads).
-- [MySQL](https://www.mysql.com/).
-- [Oracle](https://www.oracle.com/database/).
-- [PostgreSQL](https://www.postgresql.org/).
-- [Redis](https://redis.io/).
-- [SQLite](https://www.sqlite.org/).
+- [MariaDB](https://mariadb.org/)
+- [MongoDB](https://www.mongodb.com/)
+- [Microsoft Access](https://www.microsoft.com/en-us/microsoft-365/access)
+- [Microsoft SQL Server](https://www.microsoft.com/en-us/sql-server/sql-server-downloads)
+- [MySQL](https://www.mysql.com/)
+- [Oracle Database](https://www.oracle.com/database/)
+- [PostgreSQL](https://www.postgresql.org/)
+- [Redis](https://redis.io/)
+- [SQLite](https://www.sqlite.org/)
 
-### Connectors
+### Connectors & ORMs
 
-- [MariaDB Connector](https://pypi.org/project/mariadb/).
-- [PyMongo](https://pypi.org/project/pymongo/).
-- [Pyodbc](https://pypi.org/project/pymongo/).
-- [MySQL Connector](https://pypi.org/project/mysql-connector-python/).
-- [python-oracledb](https://pypi.org/project/oracledb/).
-- [Redis Connector](https://pypi.org/project/redis/).
-
----
+- [SQLAlchemy](https://www.sqlalchemy.org/)
+- [MariaDB Connector](https://pypi.org/project/mariadb/)
+- [MongoEngine](https://pypi.org/project/mongoengine/)
+- [MySQL Connector](https://pypi.org/project/mysql-connector-python/)
+- [Psycopg](https://pypi.org/project/psycopg/)
+- [PyMongo](https://pypi.org/project/pymongo/)
+- [Pyodbc](https://pypi.org/project/pyodbc/)
+- [python-oracledb](https://pypi.org/project/oracledb/)
+- [Redis Connector](https://pypi.org/project/redis/)
