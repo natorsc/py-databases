@@ -40,6 +40,32 @@ Your donation keeps this project alive and helps me continue creating and sharin
 
 ---
 
+## Uv
+
+[Site oficial](https://github.com/astral-sh/uv).
+
+### Verificar atualizações:
+
+```bash
+uv tree --outdated --depth=1
+uv lock --upgrade-package nome_do_pacote
+uv sync
+```
+
+---
+
+## Ruff
+
+[Site oficial](https://github.com/astral-sh/ruff).
+
+### Formatar código
+
+```bash
+uvx ruff check . --fix && uvx ruff format .
+```
+
+---
+
 ## Databases
 
 ### MariaDB
