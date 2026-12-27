@@ -1,6 +1,6 @@
 services:
   db:
-    image: mcr.microsoft.com/mssql/server:2022-latest
+    image: mcr.microsoft.com/mssql/server:2025-latest
     container_name: SQLServer
     restart: on-failure
     ports:
@@ -10,3 +10,9 @@ services:
       SA_PASSWORD: 'Docker.123456'
       MSSQL_PID: 'Developer'
       # MSSQL_PID: 'Express'
+    healthcheck:
+      test: ['CMD-SHELL', '/opt/mssql-tools18/bin/sqlcmd -S localhost -U sa -P Docker.123456 -C -Q "SELECT 1" || exit 1']
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
