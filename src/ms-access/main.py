@@ -31,6 +31,7 @@ cur.executemany(
         ('sandy', 19),
     ),
 )
+con.commit()
 
 # Read.
 print('\n[!] Read [!]')
@@ -66,6 +67,7 @@ cur.execute(
     query,
     ('joão', 1),
 )
+con.commit()
 
 query = 'SELECT * FROM table_name WHERE user_id = ?;'
 cur.execute(
@@ -88,6 +90,7 @@ cur.execute(
     query,
     (1,),
 )
+con.commit()
 
 query = 'SELECT * FROM table_name WHERE user_id = ?;'
 cur.execute(
@@ -96,4 +99,5 @@ cur.execute(
 )
 print(cur.fetchone())
 
+cur.close()
 con.close()

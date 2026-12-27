@@ -8,7 +8,7 @@ con = connect(
     user='dbuser',
     password='123456',
     host='localhost',
-    port='5432',
+    port=5432,
     dbname='database_name',
 )
 
@@ -49,6 +49,7 @@ cur.executemany(
         ('sandy', 19),
     ),
 )
+con.commit()
 
 # Read.
 print('\n[!] Read [!]')
@@ -92,6 +93,7 @@ cur.execute(
     query,
     ('joão', 1),
 )
+con.commit()
 
 query = 'SELECT * FROM table_name WHERE id = %s;'
 cur.execute(
@@ -114,6 +116,7 @@ cur.execute(
     query,
     (1,),
 )
+con.commit()
 
 query = 'SELECT * FROM table_name WHERE id = %s;'
 cur.execute(
@@ -122,4 +125,5 @@ cur.execute(
 )
 print(cur.fetchone())
 
+cur.close()
 con.close()

@@ -5,8 +5,7 @@ import pyodbc
 
 con = pyodbc.connect(
     'DRIVER={ODBC Driver 18 for SQL Server};'
-    'SERVER=localhost;'
-    'port=1433;'
+    'SERVER=localhost,1433;'
     'DATABASE=master;'
     'UID=sa;'
     'PWD=Docker.123456;'
@@ -40,6 +39,7 @@ cur.executemany(
         ('sandy', 19),
     ),
 )
+con.commit()
 
 # Read.
 print('\n[!] Read [!]')
@@ -83,6 +83,7 @@ cur.execute(
     query,
     ('joão', 1),
 )
+con.commit()
 
 query = 'SELECT * FROM table_name WHERE id = ?;'
 cur.execute(
@@ -105,6 +106,7 @@ cur.execute(
     query,
     (1,),
 )
+con.commit()
 
 query = 'SELECT * FROM table_name WHERE id = ?;'
 cur.execute(
@@ -113,4 +115,5 @@ cur.execute(
 )
 print(cur.fetchone())
 
+cur.close()
 con.close()

@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """CRUD - Python - MongoEngine - MongoDB."""
 
-from mongoengine import Document, IntField, StringField, connect
+from mongoengine import Document, IntField, StringField, connect, disconnect
 
 db = connect(
     username='dbuser',
@@ -65,7 +65,7 @@ if __name__ == '__main__':
     print('\n[!] Delete [!]')
     print(CollectionName.objects(id=obj_id))
 
-    CollectionName.objects(id=obj_id).first().delete()
+    CollectionName.objects(id=obj_id).delete()
     print(CollectionName.objects(id=obj_id))
 
-    db.close()
+    disconnect()
