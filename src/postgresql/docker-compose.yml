@@ -16,3 +16,8 @@ services:
       timeout: 5s
       retries: 10
       start_period: 15s
+    logging:
+      driver: json-file
+      options:
+        max-size: '10m'
+        max-file: '3'
